@@ -1,5 +1,5 @@
 Welcome to the elwiki_jsp wiki!
 
 Developing with Eclipse
-[How to prepare developing workspace](how to prepare developing workspace)
+[How to set up a development environment][How to set up a development environment]
 
