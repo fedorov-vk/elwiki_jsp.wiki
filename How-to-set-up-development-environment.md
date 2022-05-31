@@ -2,10 +2,10 @@ Currently, development can be doing under Linux or under Windows.
 
 ## Prerequisites
 ### Tools
-* Java: version 11
-* Maven: v3.8.1
-* Eclipse IDE #1 (for almost all): Eclipse IDE for RCP and RAP Developers. Least version - 2021-12 (4.22.0)
-* Eclipse IDE #2 (for model developing): Eclipse IDE for RCP and RAP Developers. Least version - 2021-12 (4.22.0)
+* Java, v11
+* Maven, v3.8.1
+* Eclipse IDE #1 (for almost all): Eclipse IDE for RCP and RAP Developers. Least version - 2022-03 (4.23.0)
+* Eclipse IDE #2 (for model developing): Eclipse Modeling Tools. Least version - 2022-03 (4.23.0)
 
 These IDE can be downloaded from [[eclipse.org](https://www.eclipse.org/downloads/packages/)]
 
