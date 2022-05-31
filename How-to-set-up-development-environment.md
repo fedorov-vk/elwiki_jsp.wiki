@@ -19,9 +19,18 @@ In the IDE, select from menu 'Help -> Eclipse Marketplace...' and adding followi
 
 ### Get ElWiki from repository
 
-In the 'Git' perspective of RCP IDE - select 'Clone Git repository'. At first dialog - specify URI of this repository. At dialog 'Local Destination' - specify required directory.
+In the 'Git' perspective of RCP IDE - select 'Clone Git repository'. At first dialog - specify URI of this repository. At dialog 'Local Destination' - specify required directory, see note.
 
-Next step - 'Import Projects...' (select this from pull-down menu)
+> **NOTE:** Locations of the p2 repositories, H2 DB - depend on the location of the cloned Git repository.
+Thus, they are currently configured relative to the following directories:
+> * Linux: `/home/vfedorov/dev/dev_wikijsp/GIT/elwiki+jsp_2021-12/`
+> * Windows: `D:/devj/dev_wikijsp/GIT/elwiki+jsp_2021-12/`
+
+> If the location of the local Git repository is not the same as above, then you should configure the path definition for the p2, H2 DB repositories.
+
+
+
+Next step - it is necessary to import the required projects into workspace, 'Import Projects...' (select this from pull-down menu).
 
 Select only the following:
 * 'Launchers' project for desired platform, linux or windows.
