@@ -4,21 +4,22 @@ Currently, development can be doing under Linux or under Windows.
 ### Tools
 * Java: version 11
 * Maven: v3.8.1
-* Eclipse IDE (for almost all): Eclipse IDE for RCP and RAP Developers. Least version - 2021-12 (4.22.0)
-* Eclipse IDE (for model developing): Eclipse IDE for RCP and RAP Developers. Least version - 2021-12 (4.22.0)
+* Eclipse IDE #1 (for almost all): Eclipse IDE for RCP and RAP Developers. Least version - 2021-12 (4.22.0)
+* Eclipse IDE #2 (for model developing): Eclipse IDE for RCP and RAP Developers. Least version - 2021-12 (4.22.0)
 
 These IDE can be downloaded from [[eclipse.org](https://www.eclipse.org/downloads/packages/)]
 
 
-## Preparing IDE, get project repository
+## Preparing RCP IDE, get project
 
-Select from menu 'Help -> Eclipse Marketplace...' and adding following:
-* _Eclipse Enterprise Java and Web Developer Tools_ 3.25 (default selected components). This is helpful for JSP and other.
+In the IDE, select from menu 'Help -> Eclipse Marketplace...' and adding following:
+* _Eclipse Enterprise Java and Web Developer Tools 3.25_ (default selected components). This is helpful for JSP and other.
+* _Sirius 7.0_ (default selected components). This is useful for reviewing modeling projects without switching to modeling IDE.
 
 
 ### Get ElWiki from repository
 
-In the 'Git' perspective of IDE - select 'Clone Git repository'. At first dialog - specify URI of this repository. At dialog 'Local Destination' - specify required directory.
+In the 'Git' perspective of RCP IDE - select 'Clone Git repository'. At first dialog - specify URI of this repository. At dialog 'Local Destination' - specify required directory.
 
 Next step - 'Import Projects...' (select this from pull-down menu)
 
@@ -35,11 +36,19 @@ Select only the following:
 * take off selection of 'features', but everything under it - leave selected
 * take off selection of 'tests', but everything under it - leave selected
 
-### Configuring IDE
+### Configuring RCP IDE
 
 In the preferences set - deselect: Version Control (Team) > Git > Projects > Automatically ignore derived resources by adding them to .gitignore
 
 In the 'Plug-in Development' perspective - set in the properties of conteiner directories ('bundles', ... 'tests') 'Derived' option of resource.
+
+### Modeling
+
+Modeling IDE
+
+In the 'Git' perspective of Modeling IDE - select 'Add existing local Git Repository', and specify directory where located cloned repository from previous step.
+
+After that, import the projects: _org.elwiki.data_, _org.elwiki.data.edit_.
 
 
 ## Configuring target platform
