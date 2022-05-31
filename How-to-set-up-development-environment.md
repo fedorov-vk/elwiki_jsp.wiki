@@ -58,7 +58,7 @@ The p2 repositories required for ElWiki are built using maven. To create these l
 > mvn p2:site
 
 The p2 repository of Eclipse 2021-12 is used also to build ElWiki. A local copy of this repository is used to develop the project. (you can use the original repository, accessible via http, but this approach makes it difficult to experiment with Eclipse plugins)
-A local copy of the repository is created using a script [[doMirror_2021-12.cmd](../utilities/doMirror_2021-12.cmd)].
+A local copy of the repository is created using a script [doMirror_2021-12.cmd](../utilities/doMirror_2021-12.cmd).
 This script should be run in a suitable location. Size of the received local repository 2021-12 - 2Gb.
 
 The description of the location of these repositories is determined from the actual location.
