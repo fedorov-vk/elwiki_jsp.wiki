@@ -42,9 +42,7 @@ In the preferences set - deselect: Version Control (Team) > Git > Projects > Aut
 
 In the 'Plug-in Development' perspective - set in the properties of conteiner directories ('bundles', ... 'tests') 'Derived' option of resource.
 
-### Modeling
-
-Modeling IDE
+### Modeling IDE
 
 In the 'Git' perspective of Modeling IDE - select 'Add existing local Git Repository', and specify directory where located cloned repository from previous step.
 
