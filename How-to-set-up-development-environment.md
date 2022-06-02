@@ -26,7 +26,7 @@ Thus, they are currently configured relative to the following directories:
 > * Linux: `/home/vfedorov/dev/dev_wikijsp/GIT/elwiki+jsp_2021-12/`
 > * Windows: `D:/devj/dev_wikijsp/GIT/elwiki+jsp_2021-12/`
 
-> If the location of the local Git repository is not the same as above, then you should configure the path definition for the p2, H2 DB repositories.
+> If the location of the local Git repository is not the same as above, then you should configure the path definition for the p2, H2 DB repositories, as described follow.
 
 
 
