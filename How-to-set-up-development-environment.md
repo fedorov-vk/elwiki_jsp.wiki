@@ -82,10 +82,8 @@ This script should be run in a suitable location. Size of the received local rep
 The description of the location of these repositories is determined from the actual location.
 
 For Linux, the placement of repository directories is described in the following files:
-* [/elwikijsp.root/repositories_list.sh](https://github.com/fedorov-vk/elwiki_jsp/blob/master/elwikijsp.root/repositories_list.sh)
-  - used for building with maven
-* [/TargetPlatform/2021-12_all(lnx).target](https://github.com/fedorov-vk/elwiki_jsp/blob/master/TargetPlatform/2021-12_all(lnx).target)
- - used for building under IDE
+* [/elwikijsp.root/repositories_list.sh](https://github.com/fedorov-vk/elwiki_jsp/blob/master/elwikijsp.root/repositories_list.sh) - is used for building with maven
+* [/TargetPlatform/2021-12_all(lnx).target](https://github.com/fedorov-vk/elwiki_jsp/blob/master/TargetPlatform/2021-12_all(lnx).target) - is used for building, running under IDE
 
 For Windows, the placement is described in the following files:
 * [/elwikijsp.root/repositories_list.cmd](https://github.com/fedorov-vk/elwiki_jsp/blob/master/elwikijsp.root/repositories_list.cmd)
