@@ -10,3 +10,5 @@ Location of log file is defined in the file `org.elwiki.log4.definition/log4j.xm
 All ElWiki functions related to the file system are performed relative to the wiki working directory.
 The wiki directory is defined in the file "org.wiki.configuration/preferences.ini". Set as `WS/`,
  and during runing it is also placed in the directory defined by the launch configuration (see above).
+
+The URI for accessing the ElWiki homepage from the browser is set as follows: `http://localhost:8088/cmd.view`
