@@ -10,12 +10,13 @@ Currently, development can be doing under Linux or under Windows.
 These IDE can be downloaded from [[eclipse.org](https://www.eclipse.org/downloads/packages/)]
 
 
-## Preparing RCP IDE, get project
+## Preparing IDE, getting project
 
-In the IDE, select from menu 'Help -> Eclipse Marketplace...' and adding following:
+In the RCP IDE, select from menu 'Help -> Eclipse Marketplace...' and adding following:
 * _Eclipse Enterprise Java and Web Developer Tools 3.25_ (default selected components). This is helpful for JSP and other.
 * _Sirius 7.0_ (default selected components). This is useful for reviewing modeling projects without switching to modeling IDE.
 
+Also add filter "target" to hide target directory of projects. It should be remembered that in this case, everything containing "target" at the beginning of the name will not be available in the IDE.
 
 ### Get ElWiki from repository
 
