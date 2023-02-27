@@ -2,7 +2,7 @@ Currently, development can be doing under Linux or under Windows.
 
 ## Prerequisites
 ### Tools
-* Java, v11
+* Java, v17
 * Maven, v3.8.1
 * Eclipse IDE #1 (for almost all): Eclipse IDE for RCP and RAP Developers. Least version - 2022-03 (4.23.0)
 * Eclipse IDE #2 (for model developing): Eclipse Modeling Tools. Least version - 2022-03 (4.23.0)
@@ -12,7 +12,7 @@ These IDE can be downloaded from [[eclipse.org](https://www.eclipse.org/download
 
 ## Preparing IDE, getting project
 
-In the RCP IDE, select from menu 'Help -> Eclipse Marketplace...' and adding following:
+Optional addition -- In the RCP IDE, select from menu 'Help -> Eclipse Marketplace...' and adding following:
 * _Eclipse Enterprise Java and Web Developer Tools 3.25_ (default selected components). This is helpful for JSP and other.
 * _Sirius 7.0_ (default selected components). This is useful for reviewing modeling projects without switching to modeling IDE.
 
