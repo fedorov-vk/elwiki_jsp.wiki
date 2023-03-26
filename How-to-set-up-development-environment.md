@@ -56,7 +56,7 @@ In the 'Plug-in Development' perspective - set in the properties of conteiner di
 
 In the 'Git' perspective of Modeling IDE - select 'Add existing local Git Repository', and specify directory where located cloned repository from previous step.
 
-After that, import the projects: _org.elwiki.data_, _org.elwiki.data.edit_.
+After that, import the projects: _org.elwiki.data_.
 
 
 ## Configuring target platform
